@@ -1,0 +1,61 @@
+{
+  "name": "paymos/yii2-paymos",
+  "description": "Official Paymos custodial crypto payment gateway extension for Yii2 — accept 4 stablecoins (USDT, USDC, USD1, DAI) and gold-backed XAUT across 13 mainnet networks.",
+  "type": "yii2-extension",
+  "license": "MIT",
+  "keywords": [
+    "yii2",
+    "extension",
+    "paymos",
+    "crypto",
+    "stablecoin",
+    "usdt",
+    "usdc",
+    "payments",
+    "webhooks"
+  ],
+  "homepage": "https://paymos.io",
+  "support": {
+    "email": "support@paymos.io",
+    "issues": "https://github.com/Paymos-labs/yii2-paymos/issues",
+    "source": "https://github.com/Paymos-labs/yii2-paymos",
+    "docs": "https://paymos.io/docs/overview"
+  },
+  "authors": [
+    {
+      "name": "Paymos Labs",
+      "email": "support@paymos.io",
+      "homepage": "https://paymos.io"
+    }
+  ],
+  "require": {
+    "php": ">=8.1",
+    "ext-hash": "*",
+    "ext-json": "*",
+    "paymos/php-sdk": "^1.13",
+    "yiisoft/yii2": "^2.0.45"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^10.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "Paymos\\Yii2\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Paymos\\Yii2\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit",
+    "test:standalone": "php tests/run.php"
+  },
+  "config": {
+    "sort-packages": true,
+    "allow-plugins": {
+      "yiisoft/yii2-composer": true
+    }
+  }
+}
